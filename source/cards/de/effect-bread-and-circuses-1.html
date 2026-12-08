@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Effekt – Brot und Spiele (Circus)</title>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&amp;family=EB+Garamond:ital,wght@0,400;0,600;1,400&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#3F6B5E}a:hover{color:#1C1A17}
+</style>
+</helmet>
+<div style="position: relative; width: 815px; height: 1110px; overflow: hidden; background: #EFE6D2">
+<div style="position: absolute; top: 0; left: 0; width: 264px; height: 360px; transform: scale(3.0871, 3.0833); transform-origin: 0 0; box-sizing: border-box; overflow: hidden; background: #EFE6D2; color: #1C1A17; font-family: 'EB Garamond', 'Cormorant Garamond', Garamond, serif">
+<div style="position: absolute; inset: 24px; border: 2px solid #3F6B5E"></div>
+
+<div style="position: absolute; inset: 31px; display: flex; flex-direction: column; align-items: center; gap: 6px">
+<div style="height: 36px; align-self: stretch; display: flex; align-items: center; justify-content: center">
+<h1 style="margin: 0; font-family: Cinzel, 'Trajan Pro', serif; font-size: 15px; line-height: 18px; font-weight: 700; letter-spacing: 0.06em; text-align: center; text-wrap: balance; color: #3F6B5E">BROT UND SPIELE</h1>
+</div>
+
+<div style="position: relative; width: 202px; height: 84px; flex-shrink: 0; background: #3F6B5E">
+<svg width="202" height="84" viewBox="0 5 202 84" role="img" aria-label="Wagenrennen im Circus Maximus" style="display: block">
+<rect x="14" y="16" width="174" height="66" rx="30" fill="none" stroke="#EFE6D2" stroke-width="1.5"></rect>
+<rect x="56" y="46" width="90" height="6" fill="#EFE6D2"></rect>
+<polygon points="99,46 101,24 103,46" fill="#EFE6D2"></polygon>
+<g fill="#EFE6D2">
+<polygon points="44,52 46,40 48,52"></polygon><polygon points="49,52 51,40 53,52"></polygon>
+<polygon points="149,52 151,40 153,52"></polygon><polygon points="154,52 156,40 158,52"></polygon>
+</g>
+<g>
+<circle cx="66" cy="36" r="4" fill="none" stroke="#EFE6D2" stroke-width="1.4"></circle>
+<rect x="63" y="29" width="7" height="5" fill="#EFE6D2"></rect>
+<circle cx="67" cy="26" r="2.2" fill="#EFE6D2"></circle>
+<ellipse cx="81" cy="31" rx="8" ry="3.5" fill="#EFE6D2"></ellipse>
+<polygon points="87,29 94,24 92,31" fill="#EFE6D2"></polygon>
+<g stroke="#EFE6D2" stroke-width="1.2"><line x1="76" y1="33" x2="73" y2="38"></line><line x1="85" y1="33" x2="89" y2="38"></line></g>
+</g>
+<g transform="translate(202 34) scale(-1 1)">
+<circle cx="66" cy="36" r="4" fill="none" stroke="#EFE6D2" stroke-width="1.4"></circle>
+<rect x="63" y="29" width="7" height="5" fill="#EFE6D2"></rect>
+<circle cx="67" cy="26" r="2.2" fill="#EFE6D2"></circle>
+<ellipse cx="81" cy="31" rx="8" ry="3.5" fill="#EFE6D2"></ellipse>
+<polygon points="87,29 94,24 92,31" fill="#EFE6D2"></polygon>
+<g stroke="#EFE6D2" stroke-width="1.2"><line x1="76" y1="33" x2="73" y2="38"></line><line x1="85" y1="33" x2="89" y2="38"></line></g>
+</g>
+<g fill="#EFE6D2" opacity="0.6"><circle cx="56" cy="38" r="1"></circle><circle cx="52" cy="35" r="0.8"></circle><circle cx="146" cy="72" r="1"></circle><circle cx="150" cy="69" r="0.8"></circle></g>
+</svg>
+</div>
+
+<div style="align-self: stretch; height: 42px; box-sizing: border-box; padding: 0 8px; display: flex; align-items: center; justify-content: center; background: #3F6B5E; font-family: Cinzel, 'Trajan Pro', serif; font-size: 13px; line-height: 16px; font-weight: 600; letter-spacing: 0.08em; text-align: center; text-wrap: balance; color: #EFE6D2">Keine Wirkung</div>
+
+<p style="margin: 0; font-size: 12px; line-height: 15px; text-align: center; text-wrap: pretty; color: #1C1A17">Das Volk ist satt und unterhalten. Behalte die Karte für dich, niemand muss wissen, dass du sie hast.</p>
+
+<div style="margin-top: auto; display: flex; flex-direction: column; align-items: center; gap: 2px">
+<p style="margin: 0; font-size: 13px; line-height: 17px; font-style: italic; text-align: center; color: #1C1A17">„Panem et circenses.“</p>
+<p style="margin: 0; font-size: 12px; line-height: 15px; text-align: center; color: #1C1A17">Juvenal</p>
+</div>
+</div>
+
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"schnittlinien":{"editor":"boolean","default":false},"$preview":{"width":815,"height":1110}}'>
+class Component extends DCLogic {
+renderVals() {
+return { schnittlinien: this.props.schnittlinien ?? false };
+}
+}
+</script>
+</body>
+</html>
