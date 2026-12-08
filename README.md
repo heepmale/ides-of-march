@@ -1,9 +1,16 @@
 # The Ides of March
 
+<p align="center">
+  <img src="print/cards/en/role-caesar.jpg" width="150" alt="Role card: Caesar">
+  <img src="print/cards/en/omen-04.jpg" width="150" alt="Omen card 4: A Raven from the Right">
+  <img src="print/cards/en/effect-veni-vidi-vici.jpg" width="150" alt="Effect card: Veni, Vidi, Vici">
+  <img src="print/cards/en/legionary-front.jpg" width="150" alt="Legionary card">
+</p>
+
 All games lie on a spectrum of how much the players' strategies can influence their probability of winning.
 Most casual games lie somewhere in the middle: thinking of a solid strategy does help, but there is also luck involved.
 On one extreme there are games like chess and Go, which are pure skill.
-My objective with this game was to create a game on the exact opposite extreme:
+My objective with this project was to create a game on the exact opposite extreme:
 **No matter the strategies of all players, everyone's probability of winning stays the same.**
 We may call this property strategy independence.
 Under this constraint, I wanted it to be as fun and engaging as possible.
@@ -30,6 +37,8 @@ otherwise (an ally wins)                   →  ±0
 
 expected gain:  (m/n)·g − (g/n)·m = 0
 ```
+
+The full rules: [Rulebook (PDF)](print/rules-en.pdf)
 
 ## What's in here
 
