@@ -59,7 +59,7 @@ source/
   <img src="photos/game-position.jpg" width="380" alt="An example position during a game">
 </p>
 
-The German version of the cards, printed. The second picture shows an example position during a game.
+The German version of the cards, printed. The second picture shows an example position during a game: Brutus is already dead, and a battle is underway, just after the omens were drawn.
 
 ## Playing without printing
 
