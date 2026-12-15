@@ -52,6 +52,15 @@ source/
   style/                   colors and fonts
 ```
 
+## Printed cards
+
+<p align="center">
+  <img src="photos/printed-cards-de.jpg" width="380" alt="The printed German cards: legionaries, roles, omens and effects">
+  <img src="photos/game-position.jpg" width="380" alt="An example position during a game">
+</p>
+
+The German version of the cards, printed. The second picture shows an example position during a game.
+
 ## Playing without printing
 
 You don't need the printed cards: standard playing cards work just as well for the roles, effects and omens, and coins or other cards for the legionaries.
